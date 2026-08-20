@@ -1,7 +1,3 @@
--- ============================================================
--- TRABAJO PRÁCTICO - VIEWS
--- Base de datos: SAKILA
--- ============================================================
 
 -- EJERCICIO 1
 CREATE OR REPLACE VIEW list_of_customers AS
@@ -139,7 +135,3 @@ SELECT * FROM list_of_customers;
 SELECT * FROM film_details;
 SELECT * FROM sales_by_film_category;
 SELECT * FROM actor_information;
-
--- ============================================================
--- FIN DEL TRABAJO
--- ============================================================
